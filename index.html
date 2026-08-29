@@ -1,0 +1,1262 @@
+<title>Custom Designs | Ibrahim - Graphic Designer</title>
+<meta name="description" content="Custom graphic design services by Ibrahim. Posters, thumbnails, social media posts, T-shirt designs, logos, banners and more.">
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        scroll-behavior: smooth;
+    }
+    body {
+        font-family: Arial, Helvetica, sans-serif;
+        background: #08080d;
+        color: white;
+        overflow-x: hidden;
+    }
+    /* =========================
+       BACKGROUND
+    ========================= */
+    body::before {
+        content: "";
+        position: fixed;
+        width: 500px;
+        height: 500px;
+        background: #7c3aed;
+        filter: blur(180px);
+        opacity: 0.18;
+        top: -150px;
+        left: -150px;
+        z-index: -2;
+    }
+    body::after {
+        content: "";
+        position: fixed;
+        width: 450px;
+        height: 450px;
+        background: #06b6d4;
+        filter: blur(180px);
+        opacity: 0.12;
+        right: -150px;
+        bottom: -100px;
+        z-index: -2;
+    }
+    /* =========================
+       NAVBAR
+    ========================= */
+    nav {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 75px;
+        background: rgba(8, 8, 13, 0.85);
+        backdrop-filter: blur(15px);
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 0 7%;
+        z-index: 1000;
+    }
+    .logo {
+        font-size: 24px;
+        font-weight: bold;
+        color: white;
+    }
+    .logo span {
+        color: #8b5cf6;
+    }
+    nav ul {
+        display: flex;
+        list-style: none;
+        gap: 30px;
+    }
+    nav ul li a {
+        color: #ddd;
+        text-decoration: none;
+        transition: 0.3s;
+        font-size: 15px;
+    }
+    nav ul li a:hover {
+        color: #a78bfa;
+    }
+    .menu-btn {
+        display: none;
+        font-size: 28px;
+        cursor: pointer;
+    }
+    /* =========================
+       HERO
+    ========================= */
+    .hero {
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 120px 8% 70px;
+        gap: 50px;
+        background:
+            linear-gradient(rgba(8,8,13,0.72), rgba(8,8,13,0.9)),
+            url("https://images.unsplash.com/photo-1626785774573-4b799315345d?auto=format&fit=crop&w=1800&q=80");
+        background-size: cover;
+        background-position: center;
+    }
+    .hero-text {
+        max-width: 650px;
+    }
+    .small-title {
+        color: #a78bfa;
+        font-weight: bold;
+        letter-spacing: 2px;
+        margin-bottom: 15px;
+        text-transform: uppercase;
+    }
+    .hero h1 {
+        font-size: clamp(45px, 7vw, 85px);
+        line-height: 0.98;
+        margin-bottom: 25px;
+    }
+    .hero h1 span {
+        background: linear-gradient(90deg, #8b5cf6, #06b6d4, #ec4899);
+        -webkit-background-clip: text;
+        color: transparent;
+    }
+    .hero p {
+        color: #c4c4c9;
+        font-size: 18px;
+        line-height: 1.7;
+        margin-bottom: 30px;
+    }
+    .buttons {
+        display: flex;
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+    .btn {
+        padding: 14px 24px;
+        border-radius: 30px;
+        text-decoration: none;
+        color: white;
+        font-weight: bold;
+        border: 1px solid rgba(255,255,255,0.15);
+        transition: 0.3s;
+        display: inline-block;
+    }
+    .btn-primary {
+        background: linear-gradient(90deg, #7c3aed, #4f46e5);
+        box-shadow: 0 10px 30px rgba(124,58,237,0.3);
+    }
+    .btn:hover {
+        transform: translateY(-3px);
+    }
+    .hero-card {
+        width: 400px;
+        max-width: 100%;
+        min-height: 450px;
+        border-radius: 30px;
+        padding: 35px;
+        background:
+            linear-gradient(rgba(10,10,18,0.45), rgba(10,10,18,0.75)),
+            url("https://images.unsplash.com/photo-1558655146-9f40138edfeb?auto=format&fit=crop&w=900&q=80");
+        background-size: cover;
+        background-position: center;
+        border: 1px solid rgba(255,255,255,0.15);
+        box-shadow: 0 30px 80px rgba(0,0,0,0.5);
+        display: flex;
+        flex-direction: column;
+        justify-content: flex-end;
+    }
+    .hero-card h2 {
+        font-size: 32px;
+        margin-bottom: 10px;
+    }
+    .hero-card p {
+        color: #ddd;
+        font-size: 15px;
+    }
+    /* =========================
+       GENERAL
+    ========================= */
+    section {
+        padding: 100px 8%;
+    }
+    .section-title {
+        text-align: center;
+        margin-bottom: 50px;
+    }
+    .section-title .tag {
+        color: #8b5cf6;
+        font-size: 14px;
+        text-transform: uppercase;
+        letter-spacing: 2px;
+        font-weight: bold;
+    }
+    .section-title h2 {
+        font-size: 45px;
+        margin-top: 10px;
+    }
+    .section-title p {
+        color: #aaa;
+        margin-top: 12px;
+    }
+    /* =========================
+       SEARCH
+    ========================= */
+    .search-box {
+        max-width: 650px;
+        margin: 0 auto 45px;
+        position: relative;
+    }
+    .search-box input {
+        width: 100%;
+        padding: 18px 55px 18px 22px;
+        border-radius: 40px;
+        border: 1px solid rgba(255,255,255,0.12);
+        outline: none;
+        background: #111119;
+        color: white;
+        font-size: 16px;
+    }
+    .search-box span {
+        position: absolute;
+        right: 20px;
+        top: 14px;
+        font-size: 22px;
+    }
+    /* =========================
+       CATEGORIES
+    ========================= */
+    .categories {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px;
+        margin-bottom: 40px;
+    }
+    .category-btn {
+        padding: 10px 18px;
+        border-radius: 25px;
+        background: #111119;
+        color: #ccc;
+        border: 1px solid rgba(255,255,255,0.1);
+        cursor: pointer;
+        transition: 0.3s;
+    }
+    .category-btn:hover,
+    .category-btn.active {
+        background: #7c3aed;
+        color: white;
+    }
+    /* =========================
+       SERVICES
+    ========================= */
+    .services-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 22px;
+    }
+    .service-card {
+        background: #111119;
+        border: 1px solid rgba(255,255,255,0.08);
+        border-radius: 22px;
+        padding: 30px;
+        transition: 0.35s;
+        position: relative;
+        overflow: hidden;
+    }
+    .service-card::before {
+        content: "";
+        position: absolute;
+        width: 120px;
+        height: 120px;
+        background: #7c3aed;
+        filter: blur(70px);
+        opacity: 0.15;
+        top: -50px;
+        right: -50px;
+    }
+    .service-card:hover {
+        transform: translateY(-8px);
+        border-color: #7c3aed;
+    }
+    .service-icon {
+        width: 55px;
+        height: 55px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 15px;
+        background: linear-gradient(135deg, #7c3aed, #06b6d4);
+        font-size: 25px;
+        margin-bottom: 20px;
+    }
+    .service-card h3 {
+        margin-bottom: 10px;
+        font-size: 21px;
+    }
+    .service-card p {
+        color: #999;
+        line-height: 1.6;
+        font-size: 14px;
+    }
+    .order-link {
+        display: inline-block;
+        margin-top: 18px;
+        color: #a78bfa;
+        text-decoration: none;
+        font-weight: bold;
+    }
+    /* =========================
+       PORTFOLIO
+    ========================= */
+    .portfolio-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+    .portfolio-item {
+        min-height: 320px;
+        border-radius: 20px;
+        overflow: hidden;
+        position: relative;
+        border: 1px solid rgba(255,255,255,0.1);
+        background: #15151e;
+    }
+    .portfolio-item img {
+        width: 100%;
+        height: 100%;
+        min-height: 320px;
+        object-fit: cover;
+        transition: 0.5s;
+    }
+    .portfolio-item:hover img {
+        transform: scale(1.08);
+    }
+    .portfolio-overlay {
+        position: absolute;
+        left: 0; .portfolio-overlay p {
+        color: #bbb;
+        font-size: 13px;
+    }
+
+    /* =========================
+       ABOUT
+    ========================= */
+
+    .about {
+        display: grid;
+        grid-template-columns: 0.8fr 1.2fr;
+        gap: 70px;
+        align-items: center;
+    }
+
+    .about-img {
+        min-height: 500px;
+        border-radius: 30px;
+
+        background:
+            linear-gradient(rgba(10,10,15,0.2), rgba(10,10,15,0.6)),
+            url("https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1000&q=80");
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .about-text h2 {
+        font-size: 48px;
+        margin-bottom: 20px;
+    }
+
+    .about-text h2 span {
+        color: #8b5cf6;
+    }
+
+    .about-text p {
+        color: #aaa;
+        line-height: 1.8;
+        margin-bottom: 18px;
+    }
+
+    .stats {
+        display: flex;
+        gap: 30px;
+        margin-top: 30px;
+        flex-wrap: wrap;
+    }
+
+    .stat h3 {
+        font-size: 30px;
+        color: #a78bfa;
+    }
+
+    .stat p {
+        font-size: 13px;
+        margin: 0;
+    }
+
+    /* =========================
+       ORDER FORM
+    ========================= */
+
+    .order-section {
+        background:
+            linear-gradient(rgba(8,8,13,0.85), rgba(8,8,13,0.92)),
+            url("https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=1800&q=80");
+
+        background-size: cover;
+        background-position: center;
+    }
+
+    .order-container {
+        max-width: 850px;
+        margin: auto;
+        background: rgba(15,15,23,0.9);
+        border: 1px solid rgba(255,255,255,0.1);
+        padding: 40px;
+        border-radius: 30px;
+        backdrop-filter: blur(15px);
+    }
+
+    .form-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 18px;
+    }
+
+    .form-group {
+        margin-bottom: 5px;
+    }
+
+    .form-group.full {
+        grid-column: 1 / -1;
+    }
+
+    label {
+        display: block;
+        color: #ccc;
+        margin-bottom: 8px;
+        font-size: 14px;
+    }
+
+    input,
+    select,
+    textarea {
+        width: 100%;
+        padding: 15px;
+        background: #09090f;
+        border: 1px solid rgba(255,255,255,0.1);
+        border-radius: 12px;
+        color: white;
+        outline: none;
+    }
+
+    textarea {
+        min-height: 130px;
+        resize: vertical;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+        border-color: #7c3aed;
+    }
+
+    .submit-btn {
+        width: 100%;
+        margin-top: 20px;
+        padding: 16px;
+        border: none;
+        border-radius: 12px;
+        color: white;
+        background: linear-gradient(90deg, #7c3aed, #4f46e5);
+        font-size: 16px;
+        font-weight: bold;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .submit-btn:hover {
+        transform: translateY(-2px);
+    }
+
+    /* =========================
+       CONTACT
+    ========================= */
+
+    .contact-grid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+    }
+
+    .contact-card {
+        background: #111119;
+        padding: 35px;
+        text-align: center;
+        border-radius: 22px;
+        border: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .contact-card .icon {
+        font-size: 35px;
+        margin-bottom: 15px;
+    }
+
+    .contact-card h3 {
+        margin-bottom: 10px;
+    }
+
+    .contact-card a {
+        color: #a78bfa;
+        text-decoration: none;
+        word-break: break-word;
+    }
+
+    /* =========================
+       FOOTER
+    ========================= */
+
+    footer {
+        border-top: 1px solid rgba(255,255,255,0.08);
+        padding: 35px 8%;
+        text-align: center;
+        color: #777;
+    }
+
+    footer strong {
+        color: #a78bfa;
+    }
+
+    /* =========================
+       RESPONSIVE
+    ========================= */
+
+    @media(max-width: 900px) {
+
+        nav ul {
+            position: absolute;
+            top: 75px;
+            left: 0;
+            width: 100%;
+            background: #0b0b11;
+            display: none;
+            flex-direction: column;
+            padding: 25px;
+            text-align: center;
+        }
+
+        nav ul.show {
+            display: flex;
+        }
+
+        .menu-btn {
+            display: block;
+        }
+
+        .hero {
+            flex-direction: column;
+            text-align: center;
+        }
+
+        .buttons {
+            justify-content: center;
+        }
+
+        .services-grid,
+        .portfolio-grid,
+        .contact-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .about {
+            grid-template-columns: 1fr;
+        }
+    }
+
+    @media(max-width: 600px) {
+
+        section {
+            padding: 70px 5%;
+        }
+
+        .hero {
+            padding: 120px 5% 60px;
+        }
+
+        .hero-card {
+            min-height: 350px;
+        }
+
+        .section-title h2 {
+            font-size: 34px;
+        }
+
+        .services-grid,
+        .portfolio-grid,
+        .contact-grid,
+        .form-grid {
+            grid-template-columns: 1fr;
+        }
+
+        .form-group.full {
+            grid-column: auto;
+        }
+
+        .about-text h2 {
+            font-size: 36px;
+        }
+
+        .about-img {
+            min-height: 350px;
+        }
+    }
+</style>
+
+</head> <body> <!-- ========================= NAVBAR ========================= --> <nav> <div class="logo">Custom<span>Designs</span></div>
+<div class="menu-btn" onclick="toggleMenu()">☰</div>
+
+<ul id="navMenu">
+    <li><a href="#home">Home</a></li>
+    <li><a href="#services">Services</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#about">About Me</a></li>
+    <li><a href="#order">Order</a></li>
+    <li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav> <!-- ========================= HERO ========================= --> <section class="hero" id="home">
+<div class="hero-text">
+
+    <div class="small-title">
+        Creative Graphic Designer
+    </div>
+
+    <h1>
+        Your Ideas.<br>
+        My <span>Design.</span>
+    </h1>
+
+    <p>
+        Welcome to Custom Designs. I create custom posters,
+        YouTube thumbnails, social media posts, T-shirt designs,
+        logos, banners and many other creative graphics for clients.
+    </p>
+
+    <div class="buttons">
+        <a href="#services" class="btn btn-primary">
+            Explore Services
+        </a>
+
+        <a href="#order" class="btn">
+            Place an Order
+        </a>
+    </div>
+
+</div>
+
+<div class="hero-card">
+
+    <h2>Custom Designs</h2>
+
+    <p>
+        Creative designs made according to your idea,
+        style and requirements.
+    </p>
+
+</div>
+
+</section> <!-- ========================= SERVICES ========================= --> <section id="services">
+<div class="section-title">
+
+    <div class="tag">What I Design</div>
+
+    <h2>My Services</h2>
+
+    <p>
+        Choose a category and get your custom design.
+    </p>
+
+</div>
+
+<div class="search-box">
+
+    <input
+        type="text"
+        id="searchInput"
+        placeholder="Search designs... e.g. Poster, Thumbnail, Logo"
+        onkeyup="searchServices()"
+    >
+
+    <span>🔎</span>
+
+</div>
+
+<div class="categories">
+
+    <button class="category-btn active" onclick="filterServices('all', this)">
+        All
+    </button>
+
+    <button class="category-btn" onclick="filterServices('poster', this)">
+        Posters
+    </button>
+
+    <button class="category-btn" onclick="filterServices('thumbnail', this)">
+        Thumbnails
+    </button>
+
+    <button class="category-btn" onclick="filterServices('social', this)">
+        Social Media
+    </button>
+
+    <button class="category-btn" onclick="filterServices('shirt', this)">
+        T-Shirt
+    </button>
+
+    <button class="category-btn" onclick="filterServices('logo', this)">
+        Logo
+    </button>
+
+    <button class="category-btn" onclick="filterServices('banner', this)">
+        Banners
+    </button>
+
+    <button class="category-btn" onclick="filterServices('business', this)">
+        Business Card
+    </button>
+
+</div>
+
+<div class="services-grid" id="servicesGrid">
+
+    <div class="service-card" data-category="poster" data-name="poster flyer event poster">
+        <div class="service-icon">🎨</div>
+        <h3>Custom Posters</h3>
+        <p>
+            Event posters, promotional posters, movie-style posters,
+            product posters and creative advertisements.
+        </p>
+        <a href="#order" class="order-link">Order Poster →</a>
+    </div>
+
+    <div class="service-card" data-category="thumbnail" data-name="youtube thumbnail video thumbnail">
+        <div class="service-icon">▶️</div>
+        <h3>YouTube Thumbnails</h3>
+        <p>
+            Eye-catching thumbnails designed to make your videos
+            look attractive and clickable.
+        </p>
+        <a href="#order" class="order-link">Order Thumbnail →</a>
+    </div>
+
+    <div class="service-card" data-category="social" data-name="instagram post social media facebook">
+        <div class="service-icon">📱</div>
+        <h3>Social Media Posts</h3>
+        <p>
+            Instagram posts, Facebook posts, promotional graphics,
+            announcements and social media content.
+        </p>
+        <a href="#order" class="order-link">Order Social Post →</a>
+    </div>
+
+    <div class="service-card" data-category="shirt" data-name="tshirt t shirt clothing shirt design">
+        <div class="service-icon">👕</div>
+        <h3>T-Shirt Designs</h3>
+        <p>
+            Custom typography, graphics and creative artwork
+            for T-shirts and clothing brands.
+        </p>
+        <a href="#order" class="order-link">Order T-Shirt →</a>
+    </div>
+
+    <div class="service-card" data-category="logo" data-name="logo branding brand identity">
+        <div class="service-icon">✦</div>
+        <h3>Logo Design</h3>
+        <p>
+            Simple, creative and memorable logo concepts for
+            personal brands, businesses and projects.
+        </p>
+        <a href="#order" class="order-link">Order Logo →</a>
+    </div>
+
+    <div class="service-card" data-category="banner" data-name="banner cover advertisement">
+        <div class="service-icon">🖼️</div>
+        <h3>Banners & Covers</h3>
+        <p>
+            YouTube banners, Facebook covers, website banners,
+            advertisements and promotional graphics.
+        </p>
+        <a href="#order" class="order-link">Order Banner →</a>
+    </div>
+
+    <div class="service-card" data-category="business" data-name="business card visiting card">
+        <div class="service-icon">💳</div>
+        <h3>Business Cards</h3>
+        <p>
+            Professional-looking business and visiting card
+            designs for individuals and small businesses.
+        </p>
+        <a href="#order" class="order-link">Order Card →</a>
+    </div>
+
+    <div class="service-card" data-category="poster" data-name="menu restaurant food">
+        <div class="service-icon">🍔</div>
+        <h3>Menu Designs</h3>
+        <p>
+            Restaurant menus, food promotional designs,
+            price lists and special offers.
+        </p>
+        <a href="#order" class="order-link">Order Menu →</a>
+    </div>
+
+    <div class="service-card" data-category="social" data-name="story instagram story">
+        <div class="service-icon">📲</div>
+        <h3>Instagram Stories</h3>
+        <p>
+            Attractive Instagram story designs for products,
+            announcements, promotions and personal pages.
+        </p>
+        <a href="#order" class="order-link">Order Story →</a>
+    </div>
+
+</div>
+
+</section> <!-- ========================= PORTFOLIO ========================= --> <section id="portfolio">
+<div class="section-title">
+
+    <div class="tag">Creative Work</div>
+
+    <h2>Design Inspiration</h2>
+
+    <p>
+        Some graphic design styles and concepts.
+    </p>
+
+</div>
+
+<div class="portfolio-grid">
+
+    <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1542744095-fcf48d80b0fd?auto=format&fit=crop&w=900&q=80" alt="Poster Design">
+
+        <div class="portfolio-overlay">
+            <h3>Creative Poster</h3>
+            <p>Poster Design</p>
+        </div>
+    </div>
+
+    <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1618005198919-d3d4b5a92ead?auto=format&fit=crop&w=900&q=80" alt="Graphic Design">
+
+        <div class="portfolio-overlay">
+            <h3>Abstract Artwork</h3>
+            <p>Graphic Design</p>
+        </div>
+    </div>
+
+    <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?auto=format&fit=crop&w=900&q=80" alt="Brand Design">
+
+        <div class="portfolio-overlay">
+            <h3>Brand Identity</h3>
+            <p>Branding</p>
+        </div>
+    </div>
+
+    <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1558655146-d09347e92766?auto=format&fit=crop&w=900&q=80" alt="Design Work">
+
+        <div class="portfolio-overlay">
+            <h3>Modern Design</h3>
+            <p>Creative Artwork</p>
+        </div>
+    </div>
+
+    <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1600508774634-4e11d34730e2?auto=format&fit=crop&w=900&q=80" alt="Typography Design">
+
+        <div class="portfolio-overlay">
+            <h3>Typography</h3>
+            <p>Creative Typography</p>
+        </div>
+    </div>
+
+    <div class="portfolio-item">
+        <img src="https://images.unsplash.com/photo-1634017839464-5c339ebe3cb4?auto=format&fit=crop&w=900&q=80" alt="Digital Art">
+
+        <div class="portfolio-overlay">
+            <h3>Digital Artwork</h3>
+            <p>Digital Design</p>
+        </div>
+    </div>
+
+</div>
+
+</section> <!-- ========================= ABOUT ME ========================= --> <section id="about">
+<div class="about">
+
+    <div class="about-img"></div>
+
+    <div class="about-text">
+
+        <div class="small-title">
+            About Me
+        </div>
+
+        <h2>
+            Hello, I'm <span>Ibrahim</span>.
+        </h2>
+
+        <p>
+            Hello, my name is Ibrahim and I am 16 years old.
+            I am a graphic designer who enjoys creating custom
+            posters, thumbnails, designs, T-shirt designs and
+            many other types of graphic design for my clients.
+        </p>
+
+        <p>
+            I am not a professional designer, but I can definitely
+            put in my best effort to make sure that the design I
+            create for you is not wasted and is useful for your needs.
+        </p>
+
+        <p>
+            I will try my best to complete your design within the
+            given time so that my client does not feel disappointed.
+            Your idea, requirements and satisfaction are important
+            to me.
+        </p>
+
+        <p>
+            Thank you for your time and for considering Custom Designs.
+        </p>
+
+        <div class="stats">
+
+            <div class="stat">
+                <h3>01</h3>
+                <p>Creative Mind</p>
+            </div>
+
+            <div class="stat">
+                <h3>100%</h3>
+                <p>Effort</p>
+            </div>
+
+            <div class="stat">
+                <h3>24/7</h3>
+                <p>Order Requests</p>
+            </div>
+
+        </div>
+
+    </div>
+
+</div>
+
+</section> <!-- ========================= ORDER ========================= --> <section class="order-section" id="order">
+<div class="section-title">
+
+    <div class="tag">Start Your Project</div>
+
+    <h2>Place Your Order</h2>
+
+    <p>
+        Tell me what you need and I will contact you.
+    </p>
+
+</div>
+
+<div class="order-container">
+
+    <form onsubmit="sendOrder(event)">
+
+        <div class="form-grid">
+
+            <div class="form-group">
+
+                <label>Your Name</label>
+
+                <input
+                    type="text"
+                    id="clientName"
+                    placeholder="Enter your name"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Design Category</label>
+
+                <select id="designType" required>
+
+                    <option value="">Select Design</option>
+
+                    <option>Poster Design</option>
+                    <option>YouTube Thumbnail</option>
+                    <option>Instagram Post</option>
+                    <option>Instagram Story</option>
+                    <option>Facebook Post</option>
+                    <option>T-Shirt Design</option>
+                    <option>Logo Design</option>
+                    <option>Banner Design</option>
+                    <option>Business Card</option>
+                    <option>Menu Design</option>
+                    <option>Other Graphic Design</option>
+
+                </select>
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Preferred Deadline</label>
+
+                <input
+                    type="date"
+                    id="deadline"
+                >
+
+            </div>
+
+            <div class="form-group">
+
+                <label>Your Contact</label>
+
+                <input
+                    type="text"
+                    id="clientContact"
+                    placeholder="WhatsApp / Email"
+                    required
+                >
+
+            </div>
+
+            <div class="form-group full">
+
+                <label>Describe Your Design</label>
+
+                <textarea
+                    id="designDetails"
+                    placeholder="Tell me about your design, colors, text, size, style, references, etc."
+                    required
+                ></textarea>
+
+            </div>
+
+        </div>
+
+        <button class="submit-btn" type="submit">
+            Send Order Request 🚀
+        </button>
+
+    </form>
+
+</div>
+
+</section> <!-- ========================= CONTACT ========================= --> <section id="contact">
+<div class="section-title">
+
+    <div class="tag">Let's Work Together</div>
+
+    <h2>Contact Me</h2>
+
+    <p>
+        Have a project in mind? Contact me directly.
+    </p>
+
+</div>
+
+<div class="contact-grid">
+
+    <div class="contact-card">
+
+        <div class="icon">📱</div>
+
+        <h3>WhatsApp</h3>
+
+        <a href="https://wa.me/923007240883" target="_blank">
+            0300 7240883
+        </a>
+
+    </div>
+
+    <div class="contact-card">
+
+        <div class="icon">📧</div>
+
+        <h3>Email</h3>
+
+        <a href="mailto:ibrahim.atelier1@gmail.com">
+            ibrahim.atelier1@gmail.com
+        </a>
+
+    </div>
+
+    <div class="contact-card">
+
+        <div class="icon">🎨</div>
+
+        <h3>Custom Designs</h3>
+
+        <p style="color:#999;">
+            Posters • Thumbnails • Social Media • T-Shirts • Logos • More
+        </p>
+
+    </div>
+
+</div>
+
+</section> <!-- ========================= FOOTER ========================= --> <footer>
+<p>
+    © 2026 <strong>Custom Designs</strong> by Ibrahim.
+    All Rights Reserved.
+</p>
+
+<p style="margin-top:8px;">
+    Designed with creativity 🎨
+</p>
+
+</footer> <!-- ========================= JAVASCRIPT ========================= --> <script>
+/* Mobile Menu */
+
+function toggleMenu() {
+
+    document
+        .getElementById("navMenu")
+        .classList
+        .toggle("show");
+
+}
+
+/* Search Services */
+
+function searchServices() {
+
+    let input =
+        document
+        .getElementById("searchInput")
+        .value
+        .toLowerCase();
+
+    let cards =
+        document.querySelectorAll(".service-card");
+
+    cards.forEach(function(card) {
+
+        let text =
+            card.innerText.toLowerCase();
+
+        let keywords =
+            card.dataset.name.toLowerCase();
+
+        if (
+            text.includes(input) ||
+            keywords.includes(input)
+        ) {
+
+            card.style.display = "block";
+
+        } else {
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+}
+
+/* Category Filter */
+
+function filterServices(category, button) {
+
+    document
+        .querySelectorAll(".category-btn")
+        .forEach(function(btn) {
+
+            btn.classList.remove("active");
+
+        });
+
+    button.classList.add("active");
+
+    document
+        .getElementById("searchInput")
+        .value = "";
+
+    let cards =
+        document.querySelectorAll(".service-card");
+
+    cards.forEach(function(card) {
+
+        if (
+            category === "all" ||
+            card.dataset.category === category
+        ) {
+
+            card.style.display = "block";
+
+        } else {
+
+            card.style.display = "none";
+
+        }
+
+    });
+
+}
+
+/* Order Form */
+
+function sendOrder(event) {
+
+    event.preventDefault();
+
+    let name =
+        document.getElementById("clientName").value;
+
+    let type =
+        document.getElementById("designType").value;
+
+    let deadline =
+        document.getElementById("deadline").value;
+
+    let contact =
+        document.getElementById("clientContact").value;
+
+    let details =
+        document.getElementById("designDetails").value;
+
+    let message =
+        "Hello Ibrahim!%0A%0A" +
+
+        "I want to place a design order.%0A%0A" +
+
+        "Name: " + encodeURIComponent(name) + "%0A" +
+
+        "Design: " + encodeURIComponent(type) + "%0A" +
+
+        "Deadline: " + encodeURIComponent(deadline) + "%0A" +
+
+        "My Contact: " + encodeURIComponent(contact) + "%0A%0A" +
+
+        "Design Details:%0A" +
+        encodeURIComponent(details);
+
+    let whatsapp =
+        "https://wa.me/923007240883?text=" + message;
+
+    window.open(whatsapp, "_blank");}
+
+        bottom: 0;
+        width: 100%;
+        padding: 25px;
+        background: linear-gradient(transparent, rgba(0,0,0,0.95));
+    }
+    .portfolio-overlay h3 {
+        margin-bottom: 5px;
+    }
+}
